@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "1068948135544",
+    "project_id": "smarthealthsense-4548d",
+    "storage_bucket": "smarthealthsense-4548d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1068948135544:android:515c7e20fbaf529308d78d",
+        "android_client_info": {
+          "package_name": "com.example.caption"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1068948135544-9gogv8e733av8881smn3l2i7me0796tf.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.caption",
+            "certificate_hash": "8bccad680ac84ff1bf91759a7e6f090eea23c056"
+          }
+        },
+        {
+          "client_id": "1068948135544-pcrj0lil40b1h5mi2vjeufpn7h01rjk2.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyABgpAMxNn0h9IkSIceqbutvRtePVgUssA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1068948135544-pcrj0lil40b1h5mi2vjeufpn7h01rjk2.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
